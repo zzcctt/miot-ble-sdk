@@ -57,7 +57,7 @@ static const char *TAG = "THERMO";
  *   THERMO_NAME —— 扫描响应里的设备名，随便改
  *   读数        —— 见下方 v_temp/v_hum/v_batt 与 sim_tick()，接真实传感器时替换 */
 #define THERMO_PID     0x055B
-#define THERMO_NAME    "LYWSD03MMC"
+#define THERMO_NAME    "ESP32C3LYWSD03MMC"
 #define ADV_PERIOD_MS  1500
 #define FRAME_SLOTS    3
 #define NVS_NS         "miot"
